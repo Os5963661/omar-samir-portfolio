@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Omar Samir — Portfolio</title>
+<meta name="claude:search" content="Black and white video portfolio of Omar Samir. Visitors watch his reels and editing work. Minimal filmmaker and editor showreel site.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#000;color:#fff;font:400 16px/1.6 Inter,system-ui,sans-serif}
+.w{max-width:1000px;margin:auto;padding:0 20px}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.95}
+h1{font-size:clamp(72px,19vw,200px)}
+h2{font-size:clamp(40px,9vw,80px);margin-bottom:28px}
+p,figcaption span{color:#999}
+header{min-height:70vh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:40px}
+nav{display:flex;flex-wrap:wrap;gap:12px 18px;margin-top:28px;border-top:1px solid #333;padding-top:16px}
+a{color:#fff}
+nav a{text-decoration:none;text-transform:uppercase;letter-spacing:.15em;font-size:13px}
+section{border-top:1px solid #fff;padding:40px 0 64px}
+figure{margin-bottom:40px}
+video{display:block;width:100%;aspect-ratio:16/9;background:#111}
+.v{max-width:360px}
+.v video{aspect-ratio:9/16}
+video[poster]:not(.on){filter:grayscale(1)}
+figcaption{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #333;padding:12px 0}
+footer{padding:24px 0 40px;border-top:1px solid #333}
+.me{display:block;width:100%;max-width:440px;height:auto;margin:0 auto -40px}
+header{padding-top:16px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:start}
+.g img{width:100%;height:auto;display:block}
+.g .wide{grid-column:1/-1}
+.out{display:flex;justify-content:space-between;gap:16px;border:1px solid #fff;padding:48px 20px;text-decoration:none;text-transform:uppercase;letter-spacing:.1em}
+.out:hover{background:#fff;color:#000}
+</style></head><body>
+<header class="w">
+<img class="me" src="me.jpg" width="900" height="900" alt="Omar Samir">
+<h1 style="position:relative">Omar<br>Samir</h1>
+<p>Video editing, reels and photography</p>
+<nav><a href="#short">Short Film</a><a href="#reels">Reels</a><a href="#editing">Editing</a><a href="#photo">Photos</a></nav>
+</header>
+<main class="w">
+<section id="short"><h2>Short Film</h2>
+<a class="out" href="https://drive.google.com/file/d/11jDWJFM8L1Yd2sAG6mYzUR-B9gBpncRA/view">Watch the film<span>▶</span></a>
+</section>
+<section id="reels"><h2>Reels</h2>
+<figure class="v"><video controls playsinline preload="none" poster="p1.jpg" src="v1.mp4"></video>
+<figcaption>LuxCars — Range Rover<span>Reel</span></figcaption></figure>
+</section>
+<section id="editing"><h2>Editing</h2>
+<figure><video controls playsinline preload="none" poster="p3.jpg" src="v3.mp4"></video>
+<figcaption>iPhone Teaser<span>Edit</span></figcaption></figure>
+<figure><video controls playsinline preload="none" poster="p2.jpg" src="v2.mp4"></video>
+<figcaption>iPhone 16 Pro Max — First Day<span>Edit</span></figcaption></figure>
+</section>
+<section id="photo"><h2>Photography</h2>
+<div class="g">
+<img src="ph1.jpg" width="1600" height="1066" loading="lazy" alt="LuxCars photography 1" class=wide>
+<img src="ph2.jpg" width="1066" height="1600" loading="lazy" alt="LuxCars photography 2">
+<img src="ph3.jpg" width="1066" height="1600" loading="lazy" alt="LuxCars photography 3">
+<img src="ph4.jpg" width="1600" height="1066" loading="lazy" alt="LuxCars photography 4" class=wide>
+<img src="ph5.jpg" width="898" height="1600" loading="lazy" alt="LuxCars photography 5">
+<img src="ph6.jpg" width="1066" height="1600" loading="lazy" alt="LuxCars photography 6">
+<img src="ph7.jpg" width="1600" height="1066" loading="lazy" alt="LuxCars photography 7" class=wide>
+</div>
+</section>
+</main>
+<footer class="w"><p>© Omar Samir</p></footer>
+<script>
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>{v.classList.add('on');document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())}))
+</script>
+</body></html>
